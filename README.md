@@ -38,8 +38,8 @@ The dataset (`heart.csv`) contains the following features:
 
 ### 1️⃣ Clone this repository
 ```bash
-git clone https://github.com/your-username/heart-disease-prediction.git
-cd heart-disease-prediction
+git clone https://github.com/Subhasree05/Heart-Disease-Prediction.git
+cd Heart-Disease-Prediction
 ```
 
 ### 2️⃣ Install dependencies
